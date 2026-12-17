@@ -1,0 +1,16 @@
+{
+  "name": "tetris-movers-23-llc",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html google675ba746f13108b0.html dist/"
+  }
+}
+
+
+
+
+
+
+
+
